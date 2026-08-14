@@ -2,7 +2,7 @@
 
 A reaction wheel pendulum that swings itself up from the hanging position and balances near vertical using torque from a spinning flywheel.
 
-Built by [Hrutvik Owal](https://in.linkedin.com/in/hrutvik-owal-5b84b8185).
+Built by [Hrutvik Owal](https://www.linkedin.com/in/hrutvikowal/).
 
 ## What is in this repo
 
